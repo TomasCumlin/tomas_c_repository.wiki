@@ -81,3 +81,11 @@ Whereof Uppmax stores up to 32 GB.
 
 
 # Project Organization
+
+This are the primary folders in the repository:
+
+Data: Soft links to the raw DNA-and RNA data and their quality reports. 
+
+Code: All code used for the analysis will be saved here. 
+
+Analysis: Various results from the different analysis steps are saved here. There will be a folder where I have all my analysis.
