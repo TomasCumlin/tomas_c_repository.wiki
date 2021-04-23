@@ -54,14 +54,24 @@ The poor quality scores occur at the end of the bases in the RNA data, which cou
 
 ### How many reads have been discarded after trimming?
 
-For sample SRR4342137 it is 238118 that's been discarded.
+For sample SRR4342137 it is around 18.3% (238118) of the length that's been discarded.
 (initial length: 1304686 | Paired read length: 834308 | Forward read length: 226067 | Reverse read length: 6193)
 
-For sample SRR4342137 it is 1213040 that's been discarded.
+For sample SRR4342139 it is around 26% (1213040) of the length that's been discarded.
 (initial length: 1213040 | Paired read length: 700394| Forward read length: 192292 | Reverse read length: 4582)
 
 
 ### How can this affect your future analyses and results?
+Since the quality of the data is now higher, the mapping is likely to be improved. 
+
 ### How is the quality of your data after trimming?
+
+After trimming, all phread scores are over 20.
+
 ### What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+Leading removes bases from the beginning if a base's quality-score is below a certain threshold.
+
+Trailing  removes bases from the end if a base's quality-score is below a certain threshold.
+
+Sliding Windows mean that the trimming will take the average within the sliding window, and if the average quality-score is below a certain threshold, the segment within the sliding window is clipped. It starts scanning at the 5' end. 
 
