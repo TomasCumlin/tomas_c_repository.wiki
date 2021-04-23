@@ -9,11 +9,12 @@ There are 4 lines in the FASRQ file for each entry:
 
 ### How is the quality of the data stored in the FASTQ files? How are paired reads identified?
 The quality is stored at the fourth line, where the ASCII character represents the phred-score of the base at the second line. 
-The paired reads are identified through the first line where the sequence identifier is. 
+
+The paired reads are identified through the first line where the sequence identifier is. The name will either end with /1 or /2 depending on which end the read originates from. 
+
+### How is the quality of your data?
 
 
-
-How is the quality of your data?
 What can generate the issues you observe in your data? Can these cause any
 Problems during subsequent analyses?
 
