@@ -28,8 +28,40 @@ When observing the per base quality, it is seen that all reads have quality scor
 
 ![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/SRR4342129_1_GC_content.png)
 
-The GC count per read does not follow the expected distribution and could be due to contaminants in the library.
+The GC count per read does not follow the expected distribution.
 
-What can generate the issues you observe in your data? Can these cause any
-Problems during subsequent analyses?
+**The RNA data (untrimmed)** 
+
+![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/SRR4342139_1_untrimmed.png)
+
+All RNA data samples show low quality scores with one example presented here. For that reason, the RNA sequence data need to be trimmed. 
+
+
+
+**The RNA data (trimmed)** 
+
+![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/forward_paired_139_1_trimmed.png)
+
+The trimming shows an improvement of the quality score where they are all over 20 now. The black whisker (which mark the 10th and 90th percentile), goes below 20 for the reverse unpaired reads. 
+
+### What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
+
+GC content not following the expected distribution could be due to contaminants in the library. In this case, it is more likely that it is because there are several organisms that have different GC-content. 
+
+The poor quality scores occur at the end of the bases in the RNA data, which could be due to adapter read-through.
+
+# Reads preprocessing
+
+### How many reads have been discarded after trimming?
+
+For sample SRR4342137 it is 238118 that's been discarded.
+(initial length: 1304686 | Paired read length: 834308 | Forward read length: 226067 | Reverse read length: 6193)
+
+For sample SRR4342137 it is 1213040 that's been discarded.
+(initial length: 1213040 | Paired read length: 700394| Forward read length: 192292 | Reverse read length: 4582)
+
+
+### How can this affect your future analyses and results?
+### How is the quality of your data after trimming?
+### What do the LEADING, TRAILING and SLIDINGWINDOW options do?
 
