@@ -61,3 +61,11 @@ As expected, some reads was trimmed. As mentioned in the quality check part, the
 
 ***
 # Metagenomic assembly - Megahit
+
+### The method
+
+Megahit is an assembler that is optimized for metagenomes. 
+The parameters taken from the original paper and are : kmin-1pass --k-min 65 --k-max 105 --k-step 10.
+
+### The Results
+### Short discussion
