@@ -13,6 +13,8 @@ The quality is stored at the fourth line, where the ASCII character represents t
 The paired reads are identified through the first line where the sequence identifier is. The name will either end with /1 or /2 depending on which end the read originates from. 
 
 ### How is the quality of your data?
+The DNA data
+
 
 
 What can generate the issues you observe in your data? Can these cause any
