@@ -9,15 +9,15 @@ A section for each analysis you run with explanations on
 ***
 
 
-### Quality check - FastQC
+# Quality check - FastQC
 
-# The method
+### The method
 
 After obtaining the RNA and DNA data, the first step was to analyse the quality of the data. The recommended program was FastQC. It is easy-to-use with no particular parameters needed. The output was a report for each sample with various quality values presented. 
 
 The most interesting output was the phred scores all bases. A high score means that there is a high probability that the base was correctly assigned. FastQC suggests that the minimum threshold of an acceptable quality score is 20. 
 
-# The results
+### The results
 
 All DNA samples showed quality scores greater than 28. An example of one of the samples are shown below.
 
@@ -34,16 +34,30 @@ After trimming the RNA reads using trimmomatic, all bases with quality score bel
 ![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/forward_paired_137_1_trimmed.png) 
 
 
-# Short discussion
+### Short discussion
 
 Since all phred scores were greater than 28 in the DNA sequences, no actions of pre-processing was pursued. 
 The RNA samples all showed quality scores lower than 20, which meant that trimming was necessary.
 
 ***
 
-### Trimming RNA data - Trimmomatic
+# Trimming RNA data - Trimmomatic
 
 
+### The Method
+
+The results from the quality check showed that trimming had to be done on the RNA data, in order to get rid of low quality data and adapters. The recommended program was trimmomatic. Trimmomatic can trim and prop FastQ data. There are two modes. The first mode is the paired end mode which maintain correspondence of read pairs and tried to find adapter or PCR primer fragments though information from the paired reads. The second mode is the Single end mode. Due to lack of knowledge with this method, the initial attempt was to have the settings for the leading, trailing and sliding windows to be the same as the example from the trimmomatic manual.
+
+### The Results
+
+Sample SRR4342137 was shortened around 18.3 %
+
+Sample SRR4342139 was shortened around 26 %
+
+
+### Short discussion 
+
+As expected, some reads was trimmed. As mentioned in the quality check part, the trimming helped removing bases where the quality score was lower than 20.
 
 ***
-### Metagenomic assembly - Megahit
+# Metagenomic assembly - Megahit
