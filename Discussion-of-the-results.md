@@ -1,4 +1,4 @@
-# 1. Reads quality control
+# Reads quality control
 
 ### What is the structure of a FASTQ file?
 There are 4 lines in the FASRQ file for each entry: 
@@ -75,3 +75,32 @@ Trailing  removes bases from the end if a base's quality-score is below a certai
 
 Sliding Windows mean that the trimming will take the average within the sliding window, and if the average quality-score is below a certain threshold, the segment within the sliding window is clipped. It starts scanning at the 5' end. 
 
+# Genome and Metagenome Assembly
+
+### What information can you get from the plots and reports given by the assembler (if you get any)?
+There are no plots or reports. 
+
+### What intermediate steps generate informative output about the assembly?
+
+kX.contigs.fa has the contigs assembled from the de Bruijn graph. X stands for the order. 
+
+kX.addi.fa is the contigs assembled after iteratively removing local low coverage unitigs in the de Bruijn graph, where X is the order. 
+
+kK.local.fa contains the locally assembled contigs for k=K. 
+
+kK.final.contigs.fa contains the stand-alone contigs for k=K; if local assembly is turned on, the file will be empty
+
+### How many contigs do you expect? How many do you obtain?
+
+### What is the difference between a ‘contig’ and a ‘unitig’?
+
+A contig is a set of reads and together they represent a consensus of DNA. Meanwhile, a unitig is a type of contig where it is consistent with all the data including reads, overlaps, and mate. 
+
+### What is the difference between a ‘contig’ and a ‘scaffold’?
+
+While contigs are overlapping reads with gaps, scaffold is a set of contigs that connected through bridges. 
+
+### What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?
+### Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
+### How different do different assemblers perform for the same data?
+### Can you see any other letter apart from AGTC in your assembly? If so, what are those?
