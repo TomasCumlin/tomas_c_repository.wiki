@@ -13,9 +13,22 @@ The quality is stored at the fourth line, where the ASCII character represents t
 The paired reads are identified through the first line where the sequence identifier is. The name will either end with /1 or /2 depending on which end the read originates from. 
 
 ### How is the quality of your data?
-The DNA data
 
+**The DNA data (already trimmed)**
 
+![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/SRR4342129_1_paired_trimmed.png)
+
+![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/SRR4342129_2_paired_trimmed.png)
+
+![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/SRR4342133_1_paired_trimmed.png)
+
+![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/SRR4342133_2_paired_trimmed.png)
+
+When observing the per base quality, it is seen that all reads have quality score greater than 28, which is considered good quality.
+
+![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/SRR4342129_1_GC_content.png)
+
+The GC count per read does not follow the expected distribution and could be due to contaminants in the library.
 
 What can generate the issues you observe in your data? Can these cause any
 Problems during subsequent analyses?
