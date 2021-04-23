@@ -1,0 +1,16 @@
+**What has been completed before this log started: **
+
+* Quality check 
+* Trimming
+* Probably assembly but not sure if results are good. 
+
+
+# 2021-04-23
+* Struggled to github to work but it eventually did once removing heavy files from the repository and re-cloning the whole repository again.
+* Started with the github wiki and set up all relevant documents, as well as catching up on all documentation that should have been done in these documents. 
+
+**To complete before/during 2021-04-26:**
+
+* Write about all methods that has been performed. 
+* Discuss the results and answers all questions relating to them. 
+* Find out how number of contigs are obtained after the assembly of DNA data. Perhaps just move on the with the quality check and see if that info is obtained there.
