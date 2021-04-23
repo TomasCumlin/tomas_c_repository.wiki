@@ -1,3 +1,7 @@
+**Instructions:**
+
+Any general thoughts, discussions, speculation, etc that you may have about the project and your overall results.
+
 # Reads quality control
 
 ### What is the structure of a FASTQ file?
