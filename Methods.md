@@ -36,8 +36,9 @@ After trimming the RNA reads using trimmomatic, all bases with quality score bel
 
 ### Short discussion
 
-Since all phred scores were greater than 28 in the DNA sequences, no actions of pre-processing was pursued. 
-The RNA samples all showed quality scores lower than 20, which meant that trimming was necessary.
+Since all phred scores were greater than 28 in the DNA sequences, it was concluded that those sample did not need any pre-processing before the assembly step.
+ 
+The RNA samples all showed quality scores lower than 20, which meant that trimming was necessary, followed by performing another quality check.
 
 ***
 
@@ -46,7 +47,14 @@ The RNA samples all showed quality scores lower than 20, which meant that trimmi
 
 ### The Method
 
-The results from the quality check showed that trimming had to be done on the RNA data, in order to get rid of low quality data and adapters. The recommended program was trimmomatic. Trimmomatic can trim and prop FastQ data. There are two modes. The first mode is the paired end mode which maintain correspondence of read pairs and tried to find adapter or PCR primer fragments though information from the paired reads. The second mode is the Single end mode. Due to lack of knowledge with this method, the initial attempt was to have the settings for the leading, trailing and sliding windows to be the same as the example from the trimmomatic manual.
+The results from the quality check showed that trimming had to be done on the RNA data, in order to get rid of low quality data and adapters. The recommended program was trimmomatic. Trimmomatic can trim and crop sequence data. There are two modes. The first mode is the paired end mode which maintain correspondence of read pairs and tries to find adapter or PCR primer fragments though information from the paired reads. The second mode is the single end mode. Due to lack of experience with this method, the initial attempt was to have the settings for the leading, trailing and sliding windows to be the same as the example from the trimmomatic manual.
+
+Leading: 3
+
+Trailing: 3
+
+Sliding Windows: 4:15
+
 
 ### The Results
 
@@ -57,7 +65,7 @@ Sample SRR4342139 was shortened around 26 %
 
 ### Short discussion 
 
-As expected, some reads was trimmed. As mentioned in the quality check part, the trimming helped removing bases where the quality score was lower than 20.
+As expected, some reads were trimmed. As mentioned in the quality check part, the trimming helped removing bases where the quality score was lower than 20. It was concluded that the RNA data was not fit for the mapping step.
 
 ***
 # Metagenomic assembly - Megahit
