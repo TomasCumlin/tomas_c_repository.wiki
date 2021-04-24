@@ -13,25 +13,25 @@ A section for each analysis you run with explanations on
 
 ### The method
 
-After obtaining the RNA and DNA data, the first step was to analyse the quality of the data. The recommended program was FastQC. It is easy-to-use with no particular parameters needed. The output was a report for each sample with various quality values presented. 
+After obtaining the RNA and DNA data, the first step was to analyse the quality of the data to see that the probability is high that a certain base was correctly assigned from the sequencing process. The recommended program was FastQC. It is easy-to-use and is suitable for short reads and no particular parameters need to be specified. The output is a report for each sample with various quality values presented. Some examples are per base gc content and sequence length distribution.
 
-The most interesting output was the phred scores all bases. A high score means that there is a high probability that the base was correctly assigned. FastQC suggests that the minimum threshold of an acceptable quality score is 20. 
+The major output that I focused on was the phred scores of all bases. A high score means that there is a high probability that the base was correctly assigned. FastQC suggests that the minimum threshold of an acceptable quality score is 20. 
 
 ### The results
 
-All DNA samples showed quality scores greater than 28. An example of one of the samples are shown below.
+All DNA samples showed quality scores greater than 28 which FastQC has classified as the top range of quality scores (the green field). An example of one of the DNA samples are shown below.
 
 ![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/SRR4342129_1_paired_trimmed.png )
 
 
-All RNA samples showed poor quality scores with many bases having a score lower than 20 towards the ends. An example of one of the samples are shown below.
+All RNA samples showed some poor quality scores with many bases having a score lower than 20 towards the ends. An example of one of the RNA samples are shown below.
 
 ![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/SRR4342137_2_untrimmed.png)
 
 
-After trimming the RNA reads using trimmomatic, all bases with quality score below 20 was removed. 
+After trimming the RNA reads using trimmomatic, all bases with quality score below 20 were removed. The example below is the same sample from above, but after trimming it.
 
-![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/forward_paired_137_1_trimmed.png) 
+![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/analysis/quality_check/reverse_paired_137_2_trimmed.png)
 
 
 ### Short discussion
