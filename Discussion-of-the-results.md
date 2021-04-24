@@ -104,19 +104,32 @@ Looking at the obtained data, it was calculated that the trimming did remove dat
 # Genome and Metagenome Assembly
 
 ### What information can you get from the plots and reports given by the assembler (if you get any)?
+
 There are no plots or reports. 
 
 ### What intermediate steps generate informative output about the assembly?
 
-kX.contigs.fa has the contigs assembled from the de Bruijn graph. X stands for the order. 
+You get the contigs in fasta-files, kK.contigs.fa, that are assembled from de Brujin graph of order K. K ranges from 65-105, with a step of 10 in between, as specified in the settings.
 
-kX.addi.fa is the contigs assembled after iteratively removing local low coverage unitigs in the de Bruijn graph, where X is the order. 
+kK.addi.fa files are assembled contigs but with local low coverage unitigs removed in the de Bruijn graph, of order K. 
 
-kK.local.fa contains the locally assembled contigs for k=K. 
+kK.local.fa files are the locally assembled contig, where k=K. 
 
-kK.final.contigs.fa contains the stand-alone contigs for k=K; if local assembly is turned on, the file will be empty
+kK.final.contigs.fa files are supposed to contain the stand-alone contigs for k=K, but these files are empty since the local assembly is turned on.
+
 
 ### How many contigs do you expect? How many do you obtain?
+
+In the original paper, they obtained 28,080 contigs that were greater than 3 kbp. Since I am working with a smaller subset of this DNA data, I am expecting that mt total amount of contigs > 3 kbp, to be smaller than 28,080. 
+
+
+Command to obtain total number of contigs from my fasta file: grep -c ">" final.contigs.fa
+
+
+I obtained 346474 contigs.
+
+
+ 
 
 ### What is the difference between a ‘contig’ and a ‘unitig’?
 
