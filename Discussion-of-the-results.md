@@ -61,6 +61,10 @@ GC content not following the expected distribution could be due to contaminants 
 The poor quality scores occur at the end of the bases in the RNA data, which is due to adapter read-through. The adapters are removed in the trimming process.
 
 
+## General thoughts/Discussion
+
+As mentioned in the questions, it can be seen that the DNA reads is of high quality and no pre-processing needs to be done before the assembly part, based on the obtained quality scores. The RNA data shows low quality scores, therefore pre-processing, in this case trimming, needs to be done to remove the adapters and low quality data. 
+
 ***
 
 # Reads preprocessing
@@ -90,6 +94,10 @@ Trailing  removes bases from the end of the read if the quality-score is below a
 
 Sliding Windows mean that the trimming will take the average within the sliding window, and if the average quality-score is below a certain threshold, the segment within the sliding window is clipped. It starts scanning at the 5' end. 
 
+## General thoughts/Discussion
+
+
+Looking at the obtained data, it was calculated that the trimming did remove data from the RNA sequences. When performing the quality check on the trimmed RNA data, it could be seen that data with low quality scores had been removed, indicating that the adapters were removed and other potential low-quality data. Since the new quality scores were greater than 20, it was concluded that the trimmed data was fit for the mapping step.
 
 ***
 
@@ -122,3 +130,7 @@ While contigs are overlapping reads with gaps, scaffold is a set of contigs that
 ### Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
 ### How different do different assemblers perform for the same data?
 ### Can you see any other letter apart from AGTC in your assembly? If so, what are those?
+
+## General thoughts/Discussion
+
+Any general thoughts, discussions, speculation, etc that you may have about the project and your overall results.
