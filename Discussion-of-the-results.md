@@ -128,7 +128,9 @@ Command to obtain total number of contigs from my fasta file: grep -c ">" final.
 
 I obtained 346474 contigs.
 
+Command to obtain number of contigs greater than 3kbp: cat final.contigs.fa | grep -v ">" | awk 'length($0) > 3000' | wc -l
 
+Number of contigs greater than 3 kbp: 9744. This is less than the original paper, which was expected.
  
 
 ### What is the difference between a ‘contig’ and a ‘unitig’?
