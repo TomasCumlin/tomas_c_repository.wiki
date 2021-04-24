@@ -87,4 +87,13 @@ k-step 10:   This is the size of kmer incriment for each iteration. A low value 
 
 
 ### The Results
+
+The result is a fasta-file that contains all contigs. There is also data saved from the intermediate steps of the assembly process. 
+
+
 ### Short discussion
+
+Evaluation of the assembly will be done in the next step: using the software metaquast. 
+
+
+***
