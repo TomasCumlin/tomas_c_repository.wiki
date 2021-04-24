@@ -143,11 +143,22 @@ While contigs are the overlapping reads with gaps, scaffold is a set of contigs 
 
 ### What are the k-mers? 
 
-### What k-mer(s) should you use? 
+K-mers are nucleotide sequences of length K. E.g. a K-mer 5 has 5 nucleotides. 
 
-### What are the problems and benefits of choosing a small kmer? And a big k-mer?
+### What k-mer(s) should you use?  What are the problems and benefits of choosing a small kmer? And a big k-mer?
+
+In this case, the recommended k-mers were in the interval between 65-105.
+The benfit of small k-mers is that there will likely be more overlaps between them and coverage will be higher.
+The benefit of big k-mers is that it will produce an easier de Brujin graph with fewer nodes and computation time will be shorter.  
+
 ### Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
+
+In spite of the quality check and trimming, there may still be errors in the sequence reads. Read-correction searches for bases with high coverage where there may be a small fraction of bases that deviates from all the other bases. The read-correction will change these bases so they are the same as the rest at that position. 
+
 ### How different do different assemblers perform for the same data?
+
+
+
 ### Can you see any other letter apart from AGTC in your assembly? If so, what are those?
 
 ## General thoughts/Discussion
