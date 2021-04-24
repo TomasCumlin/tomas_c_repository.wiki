@@ -157,7 +157,7 @@ In spite of the quality check and trimming, there may still be errors in the seq
 
 ### How different do different assemblers perform for the same data?
 
-
+From the Assemblathon 1 in 2011, where different assemblers on the same data was tested, the results were as following. N50 of the scaffolds ranged from below 10^4 bases to almost 10^7 bases. Coverage ranged from 79% to 98.9%. [Link](https://www.researchgate.net/figure/Coverage-statistics-for-the-top-assembly-from-each-team_tbl3_51650594)
 
 ### Can you see any other letter apart from AGTC in your assembly? If so, what are those?
 
