@@ -135,13 +135,17 @@ Number of contigs greater than 3 kbp: 9744. This is less than the original paper
 
 ### What is the difference between a ‘contig’ and a ‘unitig’?
 
-A contig is a set of reads and together they represent a consensus of DNA. Meanwhile, a unitig is a type of contig where it is consistent with all the data including reads, overlaps, and mate. 
+A contig is the sequenced reads assembled so the reads overlap and together representing a consensus of DNA. Meanwhile, a unitig is a type of contig where the assembly of fragments can only overlap in one way. Therefore, a unitig may be a correctly assembled part of a contig.  
 
 ### What is the difference between a ‘contig’ and a ‘scaffold’?
 
-While contigs are overlapping reads with gaps, scaffold is a set of contigs that connected through bridges. 
+While contigs are the overlapping reads with gaps, scaffold is a set of contigs that have been orientated correctly in relation to each other. 
 
-### What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?
+### What are the k-mers? 
+
+### What k-mer(s) should you use? 
+
+### What are the problems and benefits of choosing a small kmer? And a big k-mer?
 ### Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
 ### How different do different assemblers perform for the same data?
 ### Can you see any other letter apart from AGTC in your assembly? If so, what are those?
