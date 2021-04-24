@@ -5,16 +5,22 @@ Any general thoughts, discussions, speculation, etc that you may have about the 
 # Reads quality control
 
 ### What is the structure of a FASTQ file?
-There are 4 lines in the FASRQ file for each entry: 
-1. Sequence identifier: Information about the sequencing run and the cluster. 
-2. The actual sequence
-3. The + is a seperator
+
+The FASTQ file is text-based where there are 4 lines for each entry: 
+
+1. Sequence identifier: It begins with an @ and gives the name of the sequence and optionally a description.  
+2. The actual sequence in letters
+3. The + is a separator
 4. Phred-scores where ASCII character is used for each base to represent the quality at that position. 
 
-### How is the quality of the data stored in the FASTQ files? How are paired reads identified?
-The quality is stored at the fourth line, where the ASCII character represents the phred-score of the base at the second line. 
 
-The paired reads are identified through the first line where the sequence identifier is. The name will either end with /1 or /2 depending on which end the read originates from. 
+### How is the quality of the data stored in the FASTQ files?
+
+The quality is stored at the fourth line, where the ASCII character represents the quality-score of the base at the second line. 
+
+### How are paired reads identified?
+
+The paired reads are identified through the first line where the sequence identifier is. The name will either end with /1 or /2 depending on which mode the sequencing was performed at (paired end mode means the name will end with /1). 
 
 ### How is the quality of your data?
 
@@ -52,32 +58,40 @@ The trimming shows an improvement of the quality score where they are all over 2
 
 GC content not following the expected distribution could be due to contaminants in the library. In this case, it is more likely that it is because there are several organisms that have different GC-content. 
 
-The poor quality scores occur at the end of the bases in the RNA data, which could be due to adapter read-through.
+The poor quality scores occur at the end of the bases in the RNA data, which is due to adapter read-through. The adapters are removed in the trimming process.
+
+
+***
 
 # Reads preprocessing
 
 ### How many reads have been discarded after trimming?
 
-For sample SRR4342137 it is around 18.3% (238118) of the length that's been discarded.
+For sample SRR4342137 it is around 18.3 % (238118 bases) of the length that's been removed.
 (initial length: 1304686 | Paired read length: 834308 | Forward read length: 226067 | Reverse read length: 6193)
 
-For sample SRR4342139 it is around 26% (1213040) of the length that's been discarded.
+For sample SRR4342139 it is around 26 % (1213040 bases) of the length that's been removed.
 (initial length: 1213040 | Paired read length: 700394| Forward read length: 192292 | Reverse read length: 4582)
 
 
 ### How can this affect your future analyses and results?
-Since the quality of the data is now higher, the mapping is likely to be improved. 
+
+Since the quality of the data is now higher and the adapters are removed, the mapping is likely to be improved. 
 
 ### How is the quality of your data after trimming?
 
-After trimming, all phread scores are over 20.
+After trimming, all phread scores are greater than 20.
 
 ### What do the LEADING, TRAILING and SLIDINGWINDOW options do?
-Leading removes bases from the beginning if a base's quality-score is below a certain threshold.
 
-Trailing  removes bases from the end if a base's quality-score is below a certain threshold.
+Leading removes bases from start of the read if the quality-score is below a certain threshold.
+
+Trailing  removes bases from the end of the read if the quality-score is below a certain threshold.
 
 Sliding Windows mean that the trimming will take the average within the sliding window, and if the average quality-score is below a certain threshold, the segment within the sliding window is clipped. It starts scanning at the 5' end. 
+
+
+***
 
 # Genome and Metagenome Assembly
 
