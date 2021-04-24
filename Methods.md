@@ -72,8 +72,19 @@ As expected, some reads were trimmed. As mentioned in the quality check part, th
 
 ### The method
 
-Megahit is an assembler that is optimized for metagenomes. 
-The parameters taken from the original paper and are : kmin-1pass --k-min 65 --k-max 105 --k-step 10.
+Megahit is a de novo sequence assembler that is optimized for metagenomes by using de Bruijn graph. The output is all the contigs in a fasta-file.  
+
+In the original paper (paper 4), they used a different assembler, but the same settings for the different parameter were used.
+
+
+kmin-1pass:  This is a memory efficient setting if data has low depth, which is common for metagenomics data collected from soil.
+
+k-min 65:    This is the minimum size of a kmer for the assembly (and must be an odd number).
+
+k-max 105:   This is the maximum size of a kmer for the assembly (must be an odd number).
+
+k-step 10:   This is the size of kmer incriment for each iteration. A low value is more friendly to data with low coverage.
+
 
 ### The Results
 ### Short discussion
