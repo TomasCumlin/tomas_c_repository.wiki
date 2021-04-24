@@ -161,6 +161,17 @@ From the Assemblathon 1 in 2011, where different assemblers on the same data was
 
 ### Can you see any other letter apart from AGTC in your assembly? If so, what are those?
 
+Command to find characters in my fasta file that is only AGTC: cat final.contigs.fa | grep -v ">" | grep -c 'A\|C\|G\|T'
+Output: 346474
+This values matches number of contigs established earlier. 
+
+When trying to find any "N"s with command: cat final.contigs.fa | grep -v ">" | grep -c "N"
+The results is 0. 
+
+Therefore, it is concluded that there are not other characters in the fasta-file that is not A,G,T or C. 
+
+
 ## General thoughts/Discussion
 
-Any general thoughts, discussions, speculation, etc that you may have about the project and your overall results.
+
+At this stage, it seems that there are no major problems with assembled data since number of contigs seem reasonable. However, a quality check using metaquast must be performed see properly what the assembled data looks like. 
