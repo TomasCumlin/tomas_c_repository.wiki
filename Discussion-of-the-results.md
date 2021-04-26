@@ -182,8 +182,14 @@ At this stage, it seems that there are no major problems with assembled data sin
 # Assembly evaluation
 
 
-### What do measures like N50, N90, etc. mean? 
+### What do measures like N50, N90, etc. mean?
+
+NX is determined by sorting all the contigs, from longest length to the shortest. NX is then the contig length when the sorted contigs make up X % of all bases in the assembly. So, if the value is N50, it stands for the length of the contig that is detected where the sorted contigs make up 50 % of all bases in the assembly.
+ 
 ### How can they help you evaluate the quality of your assembly?
+
+A higher value for NX means more longer contigs in the assembly, but if there are a lot of gaps in the assembly, a high NX value is not necessarily better than a lower NX value in an assembly with no gaps.
+
 ### Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 ### How does your assembly compare with the reference assembly? 
 ### What can have caused the differences?
