@@ -97,3 +97,19 @@ Evaluation of the assembly will be done in the next step: using the software met
 
 
 ***
+
+# Assembly evaluation - Metaquast
+
+### The method
+
+Quast evaluates genome assemblies by computing various metrics, and Metaquast is specifically for metagenomic data since it can use multiple files (and references if wanted).
+
+The input file is the obtained fasta-file from the assembly step using megahit, since it is the assembly we want to evaluate. The fastq files with DNA data are added, where the parameter -1 specifies that it is a forward paired-end read, while -2 specifies that it is a reverse paired-end read. The parameter -t is the maximum number of threads.
+
+The output will be multi-genome tables and plots and the tool can also detect chimeric contig and regular assembly errors types.
+
+
+
+### The results
+
+### Short Discussion
