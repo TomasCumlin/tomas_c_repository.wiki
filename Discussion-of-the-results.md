@@ -184,13 +184,17 @@ At this stage, it seems that there are no major problems with assembled data sin
 
 ### What do measures like N50, N90, etc. mean?
 
-NX is determined by sorting all the contigs, from longest length to the shortest. NX is then the contig length when the sorted contigs make up X % of all bases in the assembly. So, if the value is N50, it stands for the length of the contig that is detected where the sorted contigs make up 50 % of all bases in the assembly.
+NX is determined by lining up all the contigs, from longest length to the shortest. NX is then the length of the contig that is detected where the sorted contigs make up X % of all bases in the assembly. So, if the value is N50, it stands for the length of the contig that is detected where the sorted contigs make up 50 % of all bases in the assembly. N90, is the same as N50 but change 50 % to 90 %.  
  
 ### How can they help you evaluate the quality of your assembly?
 
-A higher value for NX means more longer contigs in the assembly, but if there are a lot of gaps in the assembly, a high NX value is not necessarily better than a lower NX value in an assembly with no gaps.
+It helps estimating the completeness of the genome by giving the distribution of the contig lengths. For example, if estimating N50, you know that at least 50% of the contigs are of that minimum length and that this N50 value is the shortest contig length needed to cover 50% of the genome. This is a quick way of knowing if your assembly consists of many (perhaps too many) short contigs and longer contigs means that there are likely less number of contigs in the assembly. 
+
 
 ### Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
+
+
+
 ### How does your assembly compare with the reference assembly? 
 ### What can have caused the differences?
 ### Why do you think your assembly is better/worse than the public one?
