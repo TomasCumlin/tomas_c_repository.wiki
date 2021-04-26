@@ -175,3 +175,18 @@ Therefore, it is concluded that there are not other characters in the fasta-file
 
 
 At this stage, it seems that there are no major problems with assembled data since number of contigs seem reasonable. However, a quality check using metaquast must be performed see properly what the assembled data looks like. 
+
+
+***
+
+# Assembly evaluation
+
+
+### What do measures like N50, N90, etc. mean? 
+### How can they help you evaluate the quality of your assembly?
+### Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
+### How does your assembly compare with the reference assembly? 
+### What can have caused the differences?
+### Why do you think your assembly is better/worse than the public one?
+### When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes. Is this expected?
+### Does that mean your assembly is bad? Why?
