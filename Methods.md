@@ -88,7 +88,7 @@ k-step 10:   This is the size of kmer incriment for each iteration. A low value 
 
 ### The Results
 
-The result is a fasta-file that contains all contigs. There is also data saved from the intermediate steps of the assembly process. 
+The result is a fasta-file that contains all contigs, 346474 contigs in total and they all contain A, C, G or T letters. There is also data saved from the intermediate steps of the assembly process. 
 
 
 ### Short discussion
