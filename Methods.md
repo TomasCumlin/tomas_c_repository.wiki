@@ -104,12 +104,45 @@ Evaluation of the assembly will be done in the next step: using the software met
 
 Quast evaluates genome assemblies by computing various metrics, and Metaquast is specifically for metagenomic data since it can use multiple files (and references if wanted).
 
-The input file is the obtained fasta-file from the assembly step using megahit, since it is the assembly we want to evaluate. The fastq files with DNA data are added, where the parameter -1 specifies that it is a forward paired-end read, while -2 specifies that it is a reverse paired-end read. The parameter -t is the maximum number of threads.
+The input file is the obtained fasta-file from the assembly step using megahit, since it is the assembly we want to evaluate.
 
-The output will be multi-genome tables and plots and the tool can also detect chimeric contig and regular assembly errors types.
-
+The most important output is a report that summarises the amount of contigs of certain lengths, lengths of contigs, N50 among others.   
 
 
 ### The results
 
+|Genome statistics |	final.contigs |
+| --- | --- |
+|Genome fraction (%)| 	13.367|
+|Duplication ratio |	1.032|
+|Largest alignment |	4519|
+|Total aligned length |	349658|
+
+
+|Statistics without reference| |
+| --- | --- |	
+|# contigs| 	190394|
+|# contigs (>= 0 bp)|	346474|
+|# contigs (>= 1000 bp)|	61509|
+|# contigs (>= 5000 bp)|	3941|
+|# contigs (>= 10000 bp)|	1100|
+|# contigs (>= 25000 bp)|	204|
+|# contigs (>= 50000 bp)|	55|
+|Largest contig|	266140|
+|Total length|	231303815|
+|Total length (>= 0 bp)|	291644663|
+|Total length (>= 1000 bp)|	143821520|
+|Total length (>= 5000 bp)|	41599652|
+|Total length (>= 10000 bp)|	22518783|
+|Total length (>= 25000 bp)|	9767207|
+|Total length (>= 50000 bp)|	4757023|
+|N50|	1358|
+|N75|	764|
+|L50|	37128|
+|L75|	95711|
+
 ### Short Discussion
+
+It is seen that the number of contigs longer than 50kpb, are fewer compared to the original paper since I am working with a smaller subset of the original data. I also only obtained one reference species while I was expecting several. Since there will be a phylogeny assignment, this is something that can be overlooked at this step.
+
+***
