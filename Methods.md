@@ -152,3 +152,24 @@ It is seen that the number of contigs longer than 50kpb, are fewer compared to t
 ### The Method
 
 Metabat performs the binning of the metagenomic data by using empirical probabilistic distances of genome abundance and tetranucleotide frequency. The output is genome bins obtained from the assembly.
+
+The following command was used to obtain number of contigs for each bin.
+
+grep -c ">" "name of fasta-file" 
+
+
+### The results
+
+27 bins were obtained (as fasta files). 
+
+|File|# contigs|
+| --- | --- |	
+|binning.1.fa|962|
+|binning.2.fa|221|
+|binning.2.fa|221|
+|binning.2.fa|221|
+|binning.2.fa|221|
+|binning.2.fa|221|
+|binning.2.fa|221|
+|binning.2.fa|221|
+|binning.2.fa|221|
