@@ -14,3 +14,10 @@
 * Write about all methods that has been performed. 
 * Discuss the results and answers all questions relating to them. 
 * Find out how number of contigs are obtained after the assembly of DNA data. Perhaps just move on the with the quality check and see if that info is obtained there.
+
+# 2021-04-26
+* Completed assembly check 
+
+# 2021-04-27
+* Completed binning
+* Attempted binning evaluation but struggle to understand the output from checkm. 
