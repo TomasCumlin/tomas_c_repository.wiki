@@ -193,9 +193,12 @@ It helps estimating the completeness of the genome by giving the distribution of
 
 ### Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 
-
+Which measure is the best depends on what you want to accomplish with the assembly. In this case, completeness is highly important since we want the genomes to have enough coverage for species identification and to be able to detect as many genes as possible in order to obtain the metabolic pathways of the organisms. Total size is another important quality has out obtained genomes are expected to have a certain genome size depending on which organism it belongs to. 
 
 ### How does your assembly compare with the reference assembly? 
+
+
+
 ### What can have caused the differences?
 ### Why do you think your assembly is better/worse than the public one?
 ### When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes. Is this expected?
