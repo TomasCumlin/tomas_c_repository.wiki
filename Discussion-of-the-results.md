@@ -276,3 +276,12 @@ This gives 13320 contigs which is much closer to 12064.
 ## General thoughts/Discussion
 
 Overall, when comparing number of contigs in bins with number of contigs larger than 2.5 kbp, there is nothing unexpected. Therefore, I can proceed to to the binning evaluation.
+
+# Binning Evaluation
+
+### How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?
+### What is the difference between the estimates of “contamination” and “heterogeneity”?
+### How precise are the taxonomic ID’s you initially got?
+### Is it useful to have a rough ID of your assembled genome? Why?
+
+## General thoughts/Discussion
