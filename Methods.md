@@ -191,3 +191,10 @@ grep -c ">" "name of fasta-file"
 |binning.25.fa|292|
 |binning.26.fa|52|
 |binning.27.fa|100|
+
+### Short Discussion
+
+The original paper obtained 76 bins, while I obtained 27, which is expected since I am working with a subset. When comparing number of contigs in bins and contigs larger than 2.5 kbp in my assembly, it seems that the procedure went as expected.
+
+
+***
