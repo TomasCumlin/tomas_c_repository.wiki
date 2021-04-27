@@ -214,4 +214,13 @@ Because I am working with less data, is is expected that I would smaller contigs
 
 Since I am working with genomes of uncultivated species, this is expected since it is not a certainty that a suitable reference genome would be available in the database. Because of this, this is not enough to establish if the assembly is bad or not.
 
+## General thoughts/Discussion
 
+
+# Binning
+
+### Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they? Why are they suitable features to use?
+### Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins.
+### Do the numbers add up? Is this expected? What does it mean?
+
+## General thoughts/Discussion
