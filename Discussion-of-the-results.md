@@ -197,9 +197,21 @@ Which measure is the best depends on what you want to accomplish with the assemb
 
 ### How does your assembly compare with the reference assembly? 
 
+![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/images/assembly.JPG)
 
+
+It can be seen that the assembly from the original paper has larger contigs.
 
 ### What can have caused the differences?
+
+The differences is likely due to that I am working with a subset of the original data.
+
 ### Why do you think your assembly is better/worse than the public one?
-### When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes. Is this expected?
-### Does that mean your assembly is bad? Why?
+
+Because I am working with less data, is is expected that I would smaller contigs. This should be considered worse than the original assembly, since the smaller contigs increase the chance of smaller coverage.
+
+### When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes. Is this expected? Does that mean your assembly is bad? Why?
+
+Since I am working with genomes of uncultivated species, this is expected since it is not a certainty that a suitable reference genome would be available in the database. Because of this, this is not enough to establish if the assembly is bad or not.
+
+
