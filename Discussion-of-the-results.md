@@ -223,7 +223,9 @@ The results suggests that there is nothing out of the ordinary for my assembly.
 
 ### Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they? Why are they suitable features to use?
 
+In the assembly, contigs will overlap. Contig coverage gives you number of reads that cover a base of your contig. The more reads overlapping at a base, the higher the coverage and the more certain you can be that the base of your contig is correct.
 
+Tetranucleotides are 4 nucleotides in a row. Tetranucleotide frequency is the frequency of 4 nucleotides of a specific order in a read. This is then a good a way to match contigs since it is expected that the same tetranucleotide frequency originates from the same genome or closely related genome. 
 
 ### Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins.
 
@@ -272,3 +274,5 @@ cat /home/tomasc/genome_analysis_2021/analysis/final.contigs.fa | grep -v ">" | 
 This gives 13320 contigs which is much closer to 12064.
 
 ## General thoughts/Discussion
+
+Overall, when comparing number of contigs in bins with number of contigs larger than 2.5 kbp, there is nothing unexpected. Therefore, I can proceed to to the binning evaluation.
