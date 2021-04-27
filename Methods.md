@@ -203,7 +203,11 @@ The original paper obtained 76 bins, while I obtained 27, which is expected sinc
 
 ### The Method
 
-CheckM give basic statistics of the bins, estimates the completeness and contamination, and gives an approximated taxonomic ID.
+CheckM is a suitable tool for evaluation of metagenomic data. It gives basic statistics of the bins, estimates the completeness and contamination, and gives an approximated taxonomic ID. The input is the fasta-files, obtained from the binning step and the output is various files, including report with various statistics.
+
+Since the bin files can't contain any dots in their file-names, the following command was used to replace the dots with a dash:
+
+$ mmv '*.*' '#1_#2'
 
 ### Results
 ### Short Discussion
