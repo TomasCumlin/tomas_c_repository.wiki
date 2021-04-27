@@ -146,3 +146,9 @@ The most important output is a report that summarises the amount of contigs of c
 It is seen that the number of contigs longer than 50kpb, are fewer compared to the original paper since I am working with a smaller subset of the original data. I also only obtained one reference species while I was expecting several. Since there will be a phylogeny assignment, this is something that can be overlooked at this step.
 
 ***
+
+# Binning - Metabat
+
+### The Method
+
+Metabat performs the binning of the metagenomic data by using empirical probabilistic distances of genome abundance and tetranucleotide frequency. The output is genome bins obtained from the assembly.
