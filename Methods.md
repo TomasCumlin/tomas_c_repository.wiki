@@ -198,3 +198,9 @@ The original paper obtained 76 bins, while I obtained 27, which is expected sinc
 
 
 ***
+
+### Binning Evaluation - CheckM
+
+### The Method
+### Results
+### Short Discussion
