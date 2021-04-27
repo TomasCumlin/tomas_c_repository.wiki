@@ -199,8 +199,11 @@ The original paper obtained 76 bins, while I obtained 27, which is expected sinc
 
 ***
 
-### Binning Evaluation - CheckM
+# Binning Evaluation - CheckM
 
 ### The Method
+
+CheckM give basic statistics of the bins, estimates the completeness and contamination, and gives an approximated taxonomic ID.
+
 ### Results
 ### Short Discussion
