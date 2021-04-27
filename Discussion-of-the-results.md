@@ -216,11 +216,59 @@ Since I am working with genomes of uncultivated species, this is expected since 
 
 ## General thoughts/Discussion
 
+The results suggests that there is nothing out of the ordinary for my assembly.
+
 
 # Binning
 
 ### Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they? Why are they suitable features to use?
+
+
+
 ### Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins.
+
+|File|# contigs|
+| --- | --- |	
+|binning.1.fa|962|
+|binning.2.fa|221|
+|binning.3.fa|217|
+|binning.4.fa|406|
+|binning.5.fa|37|
+|binning.6.fa|304|
+|binning.7.fa|686|
+|binning.8.fa|341|
+|binning.9.fa|149|
+|binning.10.fa|549|
+|binning.11.fa|196|
+|binning.12.fa|416|
+|binning.13.fa|3256|
+|binning.14.fa|387|
+|binning.15.fa|827|
+|binning.16.fa|341|
+|binning.17.fa|371|
+|binning.18.fa|66|
+|binning.19.fa|161|
+|binning.20.fa|267|
+|binning.21.fa|329|
+|binning.22.fa|307|
+|binning.23.fa|388|
+|binning.24.fa|436|
+|binning.25.fa|292|
+|binning.26.fa|52|
+|binning.27.fa|100|
+|**Total**|12064|
+|**Genome assembly**|190394|
+
 ### Do the numbers add up? Is this expected? What does it mean?
+
+From the metaquast report, it is seen that the assembly consists of 190 394 contigs, while the bins in total only consists of 12 064 contigs.
+
+Metabat's procedure of dataset construction is that it uses a minimum contig size of 2.5kb with 31 overlapped bases. This reduces the number of contigs for the binning tremendously. 
+
+To obtain number of contigs in assembly that are > 2.5.kb:
+
+cat /home/tomasc/genome_analysis_2021/analysis/final.contigs.fa | grep -v ">" | awk 'length($0) > 2500' | wc -l
+
+This gives 13320 contigs which is much closer to 12064.
 
 ## General thoughts/Discussion
