@@ -281,7 +281,7 @@ Overall, when comparing number of contigs in bins with number of contigs larger 
 
 ### How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?
 
-
+CheckM uses a set of single-copy genes within a phylogenetic lineage. Completeness is based on how many of the genes are found in my genome(s). If all genes are found, then completeness is 100%. Contamination measures if a gene appears more than once in the genome (it's a single-copy gene and is supposed to appear only once). 
 
 ### What is the difference between the estimates of “contamination” and “heterogeneity”?
 ### How precise are the taxonomic ID’s you initially got?
