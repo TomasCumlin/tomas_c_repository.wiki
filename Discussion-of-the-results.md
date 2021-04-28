@@ -277,6 +277,9 @@ This gives 13320 contigs which is much closer to 12064.
 
 Overall, when comparing number of contigs in bins with number of contigs larger than 2.5 kbp, there is nothing unexpected. Therefore, I can proceed to to the binning evaluation.
 
+***
+
+
 # Binning Evaluation
 
 ### How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?
@@ -309,4 +312,7 @@ Since I am expecting my genomes to be bacteria or archaea, this is useful since 
 
 ## General thoughts/Discussion
 
-I can now filter out bins. 
+In the original paper, the selected bins had a completeness greater than 61% and all except one bin had a contamination lower than 6%. I've decided to use that as guidance and therefore use these value as thresholds to filter out bins of too low quality. I.e. in the further analysis, I will use the bins with completeness greater than 61% and contamination lower than 6%. 
+
+
+***
