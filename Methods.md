@@ -203,11 +203,40 @@ The original paper obtained 76 bins, while I obtained 27, which is expected sinc
 
 ### The Method
 
-CheckM is a suitable tool for evaluation of metagenomic data. It gives basic statistics of the bins, estimates the completeness and contamination, and gives an approximated taxonomic ID. The input is the fasta-files, obtained from the binning step and the output is various files, including report with various statistics.
+CheckM is a suitable tool for evaluation of metagenomic data. It gives basic statistics of the bins, estimates the completeness and contamination, and gives an approximated taxonomic ID. The input is the fasta-files, obtained from the binning step and the output is various files, including report with various statistics. In this case, I am mostly interested in completeness of bins and contamination, since these are important factors when it comes to assigning the correct taxonomic ID of my genomes and also do the mapping. A table that includes the contamination and completeness of the bins are presented in the obtained slurm-file after running the batch work. 
 
 Since the bin files can't contain any dots in their file-names, the following command was used to replace the dots with a dash:
 
 $ mmv '*.*' '#1_#2'
 
 ### Results
-### Short Discussion
+
+| Bin Id     | Marker lineage                   | # genomes | # markers | # marker sets | 0   | 1   | 2  | 3  | 4  | 5+ | Completeness | Contamination | Strain heterogeneity |
+|------------|----------------------------------|-----------|-----------|---------------|-----|-----|----|----|----|----|--------------|---------------|----------------------|
+| binning_13 | root (UID1)                      | 5656      | 56        | 24            | 0   | 0   | 0  | 0  | 1  | 55 | 100.00       | 761.00        | 3.53                 |
+| binning_26 | c__Gammaproteobacteria (UID4274) | 112       | 577       | 287           | 25  | 541 | 8  | 3  | 0  | 0  | 98.48        | 3.64          | 17.65                |
+| binning_1  | k__Bacteria (UID203)             | 5449      | 104       | 58            | 1   | 11  | 30 | 48 | 13 | 1  | 98.28        | 144.73        | 48.85                |
+| binning_11 | k__Bacteria (UID2565)            | 2921      | 142       | 87            | 3   | 139 | 0  | 0  | 0  | 0  | 97.63        | 0.00          | 0.00                 |
+| binning_2  | k__Bacteria (UID1453)            | 901       | 171       | 117           | 10  | 150 | 11 | 0  | 0  | 0  | 92.31        | 4.42          | 27.27                |
+| binning_25 | k__Bacteria (UID3187)            | 2258      | 188       | 117           | 19  | 165 | 4  | 0  | 0  | 0  | 86.22        | 2.56          | 25.00                |
+| binning_12 | k__Bacteria (UID203)             | 5449      | 104       | 58            | 9   | 59  | 33 | 3  | 0  | 0  | 86.21        | 29.00         | 7.14                 |
+| binning_7  | k__Archaea (UID2)                | 207       | 145       | 103           | 18  | 27  | 38 | 36 | 18 | 8  | 84.95        | 136.76        | 44.79                |
+| binning_10 | k__Bacteria (UID203)             | 5449      | 104       | 58            | 11  | 55  | 38 | 0  | 0  | 0  | 84.33        | 35.90         | 28.95                |
+| binning_5  | k__Bacteria (UID2495)            | 2993      | 147       | 91            | 21  | 126 | 0  | 0  | 0  | 0  | 81.32        | 0.00          | 0.00                 |
+| binning_16 | k__Bacteria (UID2495)            | 2993      | 147       | 91            | 35  | 111 | 1  | 0  | 0  | 0  | 77.63        | 0.10          | 0.00                 |
+| binning_24 | k__Archaea (UID2)                | 207       | 149       | 107           | 33  | 61  | 47 | 8  | 0  | 0  | 74.61        | 39.75         | 52.11                |
+| binning_20 | p__Actinobacteria (UID1454)      | 732       | 199       | 116           | 50  | 143 | 6  | 0  | 0  | 0  | 73.35        | 2.52          | 66.67                |
+| binning_14 | f__Rhodobacteraceae (UID3340)    | 84        | 568       | 330           | 154 | 400 | 14 | 0  | 0  | 0  | 69.73        | 2.32          | 78.57                |
+| binning_15 | k__Bacteria (UID2565)            | 2921      | 142       | 87            | 39  | 64  | 35 | 3  | 1  | 0  | 69.65        | 28.26         | 72.00                |
+| binning_18 | p__Euryarchaeota (UID3)          | 148       | 188       | 125           | 46  | 142 | 0  | 0  | 0  | 0  | 69.20        | 0.00          | 0.00                 |
+| binning_3  | k__Bacteria (UID2495)            | 2993      | 147       | 91            | 35  | 110 | 2  | 0  | 0  | 0  | 68.93        | 2.20          | 50.00                |
+| binning_8  | k__Bacteria (UID1453)            | 901       | 171       | 117           | 48  | 121 | 2  | 0  | 0  | 0  | 67.44        | 0.71          | 0.00                 |
+| binning_23 | o__Actinomycetales (UID1663)     | 488       | 310       | 185           | 105 | 199 | 6  | 0  | 0  | 0  | 65.39        | 1.35          | 16.67                |
+| binning_17 | c__Gammaproteobacteria (UID4267) | 119       | 544       | 284           | 236 | 305 | 3  | 0  | 0  | 0  | 58.21        | 0.62          | 100.00               |
+| binning_4  | k__Bacteria (UID203)             | 5449      | 104       | 58            | 71  | 33  | 0  | 0  | 0  | 0  | 44.44        | 0.00          | 0.00                 |
+| binning_22 | k__Bacteria (UID1453)            | 901       | 171       | 117           | 88  | 79  | 4  | 0  | 0  | 0  | 39.75        | 3.42          | 75.00                |
+| binning_21 | k__Bacteria (UID203)             | 5449      | 104       | 58            | 78  | 21  | 4  | 1  | 0  | 0  | 37.93        | 10.34         | 57.14                |
+| binning_19 | p__Cyanobacteria (UID2143)       | 129       | 472       | 368           | 313 | 158 | 1  | 0  | 0  | 0  | 33.90        | 0.27          | 0.00                 |
+| binning_6  | k__Bacteria (UID2565)            | 2921      | 140       | 85            | 108 | 31  | 1  | 0  | 0  | 0  | 19.93        | 1.18          | 0.00                 |
+| binning_9  | p__Euryarchaeota (UID3)          | 148       | 188       | 125           | 154 | 34  | 0  | 0  | 0  | 0  | 15.77        | 0.00          | 0.00                 |
+| binning_27 | k__Bacteria (UID203)             | 5449      | 102       | 56            | 99  | 3   | 0  | 0  | 0  | 0  | 3.57         | 0.00          | 0.00                 |
