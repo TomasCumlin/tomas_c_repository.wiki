@@ -246,4 +246,11 @@ $ mmv '*.*' '#1_#2'
 From these results, it was concluded to use bins with completeness greater than 61 % and contamination lower than 6 %, thresholds obtained from the original paper, as those were the limits used for their selected bins. 
 
 
-***
+*** 
+
+# Annotation - Prokka
+
+### The method
+
+
+Prokka provides structural and functional annotation of the genomic data.  
