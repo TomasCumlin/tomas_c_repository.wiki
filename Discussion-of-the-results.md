@@ -281,10 +281,26 @@ Overall, when comparing number of contigs in bins with number of contigs larger 
 
 ### How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?
 
-CheckM uses a set of single-copy genes within a phylogenetic lineage. Completeness is based on how many of the genes are found in my genome(s). If all genes are found, then completeness is 100%. Contamination measures if a gene appears more than once in the genome (it's a single-copy gene and is supposed to appear only once). 
+CheckM uses a set of single-copy genes within a phylogenetic lineage. Completeness is based on how many of the genes are found in my genome(s). If all genes are found, then completeness is 100 %. Contamination measures if a gene appears more than once in the genome (it's a single-copy gene and is supposed to appear only once). 
+
+It probably doesn't fully reflect the actual completeness and contamination of my genomes since my data consist of unknown species that's been checked against a reference of known species. 
 
 ### What is the difference between the estimates of “contamination” and “heterogeneity”?
+
+Contamination is a measurement of how many times a single-copy gene appears. Meanwhile, heterogeneity is the proportion of contamination that appear to come from the same species or very closely related species. A low value means that the multiple copies of the marker gene probably originates from divergent species while a high value means that they are from closely related organisms. 
+
 ### How precise are the taxonomic ID’s you initially got?
+
+| Taxonimic Rank | Proportion of bins (%) |
+|----------------|------------------------|
+| Kingdom        | 70.4                   |
+| Phylum         | 14.8                   |
+| Class          | 3.7                    |
+| Order          | 3.7                    |
+| Family         | 3.7                    |
+
+The preciseness varies between the bins. As the table shows, the majority of the bins are at kingdom level, followed by the phylum. Only three bins were classified at its class, order or family respectively. 
+
 ### Is it useful to have a rough ID of your assembled genome? Why?
 
 ## General thoughts/Discussion
