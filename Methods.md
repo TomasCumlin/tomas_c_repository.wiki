@@ -240,3 +240,10 @@ $ mmv '*.*' '#1_#2'
 | binning_6  | k__Bacteria (UID2565)            | 2921      | 140       | 85            | 108 | 31  | 1  | 0  | 0  | 0  | 19.93        | 1.18          | 0.00                 |
 | binning_9  | p__Euryarchaeota (UID3)          | 148       | 188       | 125           | 154 | 34  | 0  | 0  | 0  | 0  | 15.77        | 0.00          | 0.00                 |
 | binning_27 | k__Bacteria (UID203)             | 5449      | 102       | 56            | 99  | 3   | 0  | 0  | 0  | 0  | 3.57         | 0.00          | 0.00                 |
+
+### Short Discussion
+
+From these results, it was concluded to use bins with completeness greater than 61 % and contamination lower than 6 %, thresholds obtained from the original paper, as those were the limits used for their selected bins. 
+
+
+***
