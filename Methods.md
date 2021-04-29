@@ -265,15 +265,15 @@ grep -c "hypothetical protein" <fasta file>
 |Bin|Kingdom|Contigs|bases|CDS|rRNA|tRNA|tmRNA|Hypothetical proteins| 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 |Bin 2|Bacteria|221|1904290|1840|4|31|1|695|
-|Bin 3|Bacteria|217|1400368|1302||25|1|616|
+|Bin 3|Bacteria|217|1400368|1302|n/a|25|1|616|
 |Bin 5|Bacteria|37|1604975|1432|1|35|1|668|
-|Bin 8|Bacteria|341|1634917|1566||29|n/a|648|
+|Bin 8|Bacteria|341|1634917|1566|n/a|29|n/a|648|
 |Bin 11|Bacteria|196|3554206|2780|1|52|1|1552|
 |Bin 12|Bacteria|416|2821187|2792|1|45|n/a|1332|
 |Bin 15|Bacteria|827|4156996|3638|1|71|n/a|2316|
 |Bin 16|Bacteria|341|2122041|1941|1|29|n/a|1079|
 |Bin 18|Archaea|66|1384100|1169|1|39|n/a|699|
-|Bin 20|Bacteria|267|1287121|1376||32|n/a|695|
+|Bin 20|Bacteria|267|1287121|1376|n/a|32|n/a|695|
 |Bin 23|Bacteria|388|1985380|1989|n/a|51|1|1086|
 |Bin 25|Bacteria|292|2675843|2450|n/a|33|n/a|1167|
 |Bin 26|Bacteria|52|2568295|2511|1|39|1|975|
