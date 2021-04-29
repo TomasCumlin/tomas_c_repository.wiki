@@ -255,8 +255,24 @@ From these results, it was concluded to use bins with completeness greater than 
 
 Prokka provides structural and functional annotation of the genomes from the binning. Besides adding in input files (the bins fasta-files) and output directory in the script for prokka, some other parameters are specified. The binning evaluation using checkM gave the information if the bin is of the bacteria or archaea domain, which is something that must be specified in the annotation mode in order to improve the annotation (bacteria is default so this parameter can be left out for those bins). Another parameter to specify is that the data is metagenomic data. Adding "-- prefix .." tells the software what name the output folder should have for that specific bin. 
 
-The output is a set of files for each bin. E.g. faa and gff. 
+The output is a set of files for each bin. E.g. txt and gff. 
 
 ### The Results
+
+|Bin|Kingdom|Contigs|bases|CDS|rRNA|tRNA|tmRNA|Hypothetical proteins| 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+|Bin 2|Bacteria|221|1904290|1840|4|31|1|695|
+|Bin 3|Bacteria|217|1400368|1302||25|1|616|
+|Bin 5|Bacteria|37|1604975|1432|1|35|1|668|
+|Bin 8|Bacteria|341|1634917|1566||29||648|
+|Bin 11|Bacteria|196|3554206|2780|1|52|1|1552|
+|Bin 3|Bacteria|217|1400368|1302||25|1|616|
+|Bin 3|Bacteria|217|1400368|1302||25|1|616|
+|Bin 3|Bacteria|217|1400368|1302||25|1|616|
+|Bin 3|Bacteria|217|1400368|1302||25|1|616|
+|Bin 3|Bacteria|217|1400368|1302||25|1|616|
+|Bin 3|Bacteria|217|1400368|1302||25|1|616|
+|Bin 3|Bacteria|217|1400368|1302||25|1|616|
+|Bin 3|Bacteria|217|1400368|1302||25|1|616|
 
 ### Short Discussion 
