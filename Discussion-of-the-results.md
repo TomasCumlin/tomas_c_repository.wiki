@@ -366,9 +366,21 @@ The genomes of eukaryotes are larger compared to prokaryotic genomes and contain
 | Bin 25 | 1167                  | 2450                     | 48                                      |
 | Bin 26 | 975                   | 2511                     | 39                                      |
 
-As seen in the table, roughly 50% of all annotated genes are hypothetical genes. The reason why proportion of hypothetical genes is so high is because these genomes are from relatively unknown species. During annotation, they are compared to sequences from known species and therefore it will be difficult to predict many genes since these are sequences the algorithms are unfamiliar with.  
+As seen in the table, roughly 50% of all annotated genes are hypothetical genes. The reason why proportion of hypothetical genes is so high is because these genomes are from relatively unknown species. During annotation, they are compared to sequences from known species and therefore it will be difficult to predict many genes since these are sequences the algorithms are unfamiliar with, thus many genes will become hypothetical genes because there is no match in the database.
+
+One way to tackle this is to test different annotation softwares that uses different databases for the annotation. 
 
 ### How can you evaluate the quality of the obtained functional annotation?
+
+One way is to check the e-value for each protein to see how significant the result is. The lower e-value, the higher the probability that the protein was correctly annotated.
+
 ### How comparable are the results obtained from two different structural annotation softwares?
 
+In this case it is difficult to compare two softwares since there is no exact reference genome which both softwares can use. Therefore, the results will be difficult to compare.
+
 ## General thoughts/Discussion
+
+Overall, Prokka managed to detect several coding regions of the bins, even though it wasn't possible to predict protein for many of these.
+
+
+***
