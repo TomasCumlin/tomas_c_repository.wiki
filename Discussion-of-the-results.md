@@ -319,7 +319,29 @@ In the original paper, the selected bins had a completeness greater than 61% and
 # Annotation
 
 ### What types of features are detected by the software? Which ones are more reliable a priori?
+
+In the txt-file, there are statistics relating to the annotated features, which are number of contigs, bases, CDS, rRNA, tRNA and tmRNA per bin. The faa-file gives the protein translated from the CDS sequences. Number of contigs, bases and CDS are the most reliable a priori while the features that are predicted, rRNA, tRNA, tmRNA and proteins will have an uncertainty. 
+
 ### How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
+
+|Bin|Kingdom|Contigs|bases|CDS|rRNA|tRNA|tmRNA|Hypothetical proteins| 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+|Bin 2|Bacteria|221|1904290|1840|4|31|1|695|
+|Bin 3|Bacteria|217|1400368|1302|n/a|25|1|616|
+|Bin 5|Bacteria|37|1604975|1432|1|35|1|668|
+|Bin 8|Bacteria|341|1634917|1566|n/a|29|n/a|648|
+|Bin 11|Bacteria|196|3554206|2780|1|52|1|1552|
+|Bin 12|Bacteria|416|2821187|2792|1|45|n/a|1332|
+|Bin 15|Bacteria|827|4156996|3638|1|71|n/a|2316|
+|Bin 16|Bacteria|341|2122041|1941|1|29|n/a|1079|
+|Bin 18|Archaea|66|1384100|1169|1|39|n/a|699|
+|Bin 20|Bacteria|267|1287121|1376|n/a|32|n/a|695|
+|Bin 23|Bacteria|388|1985380|1989|n/a|51|1|1086|
+|Bin 25|Bacteria|292|2675843|2450|n/a|33|n/a|1167|
+|Bin 26|Bacteria|52|2568295|2511|1|39|1|975|
+
+
+
 ### Why is it more difficult to do the functional annotation in eukaryotic genomes?
 ### How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
 ### How can you evaluate the quality of the obtained functional annotation?
