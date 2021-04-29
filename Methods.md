@@ -279,3 +279,8 @@ grep -c "hypothetical protein" <fasta file>
 |Bin 26|Bacteria|52|2568295|2511|1|39|1|975|
 
 ### Short Discussion 
+
+The results show that prokka detected several protein-coding regions in the bins but struggled to annotate many, since these genomes are from less studied species. 
+
+
+***
