@@ -253,9 +253,12 @@ From these results, it was concluded to use bins with completeness greater than 
 ### The method
 
 
-Prokka provides structural and functional annotation of the genomes from the binning. Besides adding in input files (the bins fasta-files) and output directory in the script for prokka, some other parameters are specified. The binning evaluation using checkM gave the information if the bin is of the bacteria or archaea domain, which is something that must be specified in the annotation mode in order to improve the annotation (bacteria is default so this parameter can be left out for those bins). Another parameter to specify is that the data is metagenomic data. Adding "-- prefix .." tells the software what name the output folder should have for that specific bin. 
+Prokka provides structural and functional annotation of the genomes from the binning. Besides adding in input files (the bins fasta-files) and output directory in the script for prokka, some other parameters are specified. The binning evaluation using checkM gave the information if the bin is of the bacteria or archaea domain, which is specified in the annotation mode in order to improve the annotation (bacteria is default so this parameter can be left out for those bins). Another parameter to specify is that the data is metagenomic data. Adding "-- prefix .." tells the software what name the output folder should have for that specific bin. 
 
-The output is a set of files for each bin. E.g. txt and gff. 
+The output is a set of files for each bin. A txt file gives the number of contigs, bases, CDS, rRNA, tRNA and tmRNA. A faa-file is the protein fasta file. The number of hypothetical proteins are obtained using this command:
+
+grep -c "hypothetical protein" <fasta file>
+
 
 ### The Results
 
@@ -266,13 +269,13 @@ The output is a set of files for each bin. E.g. txt and gff.
 |Bin 5|Bacteria|37|1604975|1432|1|35|1|668|
 |Bin 8|Bacteria|341|1634917|1566||29||648|
 |Bin 11|Bacteria|196|3554206|2780|1|52|1|1552|
-|Bin 3|Bacteria|217|1400368|1302||25|1|616|
-|Bin 3|Bacteria|217|1400368|1302||25|1|616|
-|Bin 3|Bacteria|217|1400368|1302||25|1|616|
-|Bin 3|Bacteria|217|1400368|1302||25|1|616|
-|Bin 3|Bacteria|217|1400368|1302||25|1|616|
-|Bin 3|Bacteria|217|1400368|1302||25|1|616|
-|Bin 3|Bacteria|217|1400368|1302||25|1|616|
-|Bin 3|Bacteria|217|1400368|1302||25|1|616|
+|Bin 12|Bacteria|416|2821187|2792|1|45||1332|
+|Bin 15|Bacteria|827|4156996|3638|1|71||2316|
+|Bin 16|Bacteria|341|2122041|1941|1|29||1079|
+|Bin 18|Bacteria|66|1384100|1169|1|39||699|
+|Bin 20|Bacteria|267|1287121|1376||32||695|
+|Bin 23|Bacteria|388|1985380|1989|n/a|51|1|1086|
+|Bin 25|Bacteria|292|2675843|2450|n/a|33|n/a|1167|
+|Bin 26|Bacteria|52|2568295|2511|1|39|1|975|
 
 ### Short Discussion 
