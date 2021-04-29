@@ -253,4 +253,10 @@ From these results, it was concluded to use bins with completeness greater than 
 ### The method
 
 
-Prokka provides structural and functional annotation of the genomic data.  
+Prokka provides structural and functional annotation of the genomes from the binning. Besides adding in input files (the bins fasta-files) and output directory in the script for prokka, some other parameters are specified. The binning evaluation using checkM gave the information if the bin is of the bacteria or archaea domain, which is something that must be specified in the annotation mode in order to improve the annotation (bacteria is default so this parameter can be left out for those bins). Another parameter to specify is that the data is metagenomic data. Adding "-- prefix .." tells the software what name the output folder should have for that specific bin. 
+
+The output is a set of files for each bin. E.g. faa and gff. 
+
+### The Results
+
+### Short Discussion 
