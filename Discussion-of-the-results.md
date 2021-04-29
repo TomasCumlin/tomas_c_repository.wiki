@@ -324,6 +324,7 @@ In the txt-file, there are statistics relating to the annotated features, which 
 
 ### How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
+
 |Bin|Kingdom|Contigs|bases|CDS|rRNA|tRNA|tmRNA|Hypothetical proteins| 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 |Bin 2|Bacteria|221|1904290|1840|4|31|1|695|
@@ -341,9 +342,32 @@ In the txt-file, there are statistics relating to the annotated features, which 
 |Bin 26|Bacteria|52|2568295|2511|1|39|1|975|
 
 
+The table summarises the amount of each feature for each bin. Overall, my bins have less contigs compared to the authors' bins. 
 
 ### Why is it more difficult to do the functional annotation in eukaryotic genomes?
+
+The genomes of eukaryotes are larger compared to prokaryotic genomes and contain more sequences of non-coding DNA as well as repetitive regions. Therefore, eukaryotic genomes are more complex, thus more difficult to predict function on. Eukaryotes also has alternative splicing, where different isoform protein are derived from the same sequence, which makes it extra difficult to predict the correct protein for that sequence.
+
 ### How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
+
+| Bin    | Hypothetical proteins | Total predicted proteins | Hypothetical proteins, proportion   (%) |
+|--------|-----------------------|--------------------------|-----------------------------------------|
+| Bin 2  | 695                   | 1840                     | 38                                      |
+| Bin 3  | 616                   | 1302                     | 47                                      |
+| Bin 5  | 668                   | 1432                     | 47                                      |
+| Bin 8  | 648                   | 1566                     | 41                                      |
+| Bin 11 | 1552                  | 2780                     | 56                                      |
+| Bin 12 | 1332                  | 2792                     | 48                                      |
+| Bin 15 | 2316                  | 3638                     | 64                                      |
+| Bin 16 | 1079                  | 1941                     | 56                                      |
+| Bin 18 | 699                   | 1169                     | 60                                      |
+| Bin 20 | 695                   | 1376                     | 51                                      |
+| Bin 23 | 1086                  | 1989                     | 55                                      |
+| Bin 25 | 1167                  | 2450                     | 48                                      |
+| Bin 26 | 975                   | 2511                     | 39                                      |
+
+As seen in the table, roughly 50% of all annotated genes are hypothetical genes. The reason why proportion of hypothetical genes is so high is because these genomes are from relatively unknown species. During annotation, they are compared to sequences from known species and therefore it will be difficult to predict many genes since these are sequences the algorithms are unfamiliar with.  
+
 ### How can you evaluate the quality of the obtained functional annotation?
 ### How comparable are the results obtained from two different structural annotation softwares?
 
