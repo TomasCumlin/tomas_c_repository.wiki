@@ -284,3 +284,14 @@ The results show that prokka detected several protein-coding regions in the bins
 
 
 ***
+
+# Mapping - BWA
+
+### The method
+
+BWA is used to map sequences against a reference sequence. In this case, the reference genomes are my bins and the sequences that I map are my trimmed RNA data. This means that code must be written for all 13 bins. The output is a sam-file. 
+
+### The results
+
+### Short Discussion
+
