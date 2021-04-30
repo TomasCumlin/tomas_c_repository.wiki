@@ -20,4 +20,12 @@
 
 # 2021-04-27
 * Completed binning
-* Attempted binning evaluation but struggle to understand the output from checkm. 
+* Attempted binning evaluation but struggle to understand the output from checkm.
+
+# 2021-04-28
+* Completed analysis of the bins.
+* Ran annotation script but didn't look at the output. 
+
+# 2021-04-28
+* Completed analysis of the annotation
+* Ran mapping script but didn't look at the output. 
