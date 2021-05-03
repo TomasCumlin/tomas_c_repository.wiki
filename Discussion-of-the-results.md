@@ -385,9 +385,14 @@ Overall, Prokka managed to detect several coding regions of the bins, even thoug
 
 ***
 
-### Mapping
+# Mapping
 
 ### What percentage of your reads map back to your contigs? Why do you think that is?
+
+|Bin|sample_37|mapped (%)|sample_38|mapped (%)| 
+| --- | --- | --- | --- | --- |
+ 
+
 ### What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
 ### What percentage of reads map to genes?
 ### How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
@@ -395,3 +400,14 @@ Overall, Prokka managed to detect several coding regions of the bins, even thoug
 ### Do you see big differences between replicates?
 
 ## General thoughts/Discussion
+
+***
+
+# Post-mapping analyses
+
+### What is the structure of a SAM file, and how does it relate to a BAM file?
+### What is the structure of vcf and bcf files?
+### How many SNPs and INDELs do you get?
+### How is the quality of those variants?
+### What is the difference between the variant quality, the mapping quality and the fastq quality?
+### How are these variantes distributed along the genome?
