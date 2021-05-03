@@ -389,11 +389,16 @@ Overall, Prokka managed to detect several coding regions of the bins, even thoug
 
 ### What percentage of your reads map back to your contigs? Why do you think that is?
 
-|Bin|sample_37|mapped (%)|sample_38|mapped (%)| 
+|Bin|sample_37|mapped (%)|sample_39|mapped (%)| 
 | --- | --- | --- | --- | --- |
  
-
 ### What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
+
+The mRNA is likely to differ from the sequence on the genome it was derived from. The mRNA will have had undergone splicing, where the intron are removed and exons merged together, leading to a different sequence than the original sequence on the genome which may be more difficult to find and map against. The mRNA may also exist in different isoforms, meaning that a limited aligner may be able to map one isoform, but not others. The mRNA also has the added polyA tail at the end, which can disrupt the alignment since it doesn't exist in the original DNA sequence. 
+
+The problem will differ between alignment of prokaryotic and eukaryotic genomes since prokaryotic genomes contain less intron and will have less of this problem, while the eukaryotic genome is much more complex with more introns and repetitive sequences, making it more difficult to map mRNA against it. 
+
+
 ### What percentage of reads map to genes?
 ### How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
 ### What do you interpret from your read coverage differences across the genome?
