@@ -301,3 +301,16 @@ $ samtools flagstat bin_X_3X_sorted.bam
 
 ### Short Discussion
 
+***
+
+# Read counting - HTSeq
+
+### The method
+
+
+
+### The results
+
+### Short Discussion
+
+
