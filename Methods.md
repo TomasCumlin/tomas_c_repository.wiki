@@ -285,11 +285,17 @@ The results show that prokka detected several protein-coding regions in the bins
 
 ***
 
-# Mapping - BWA
+# Mapping - BWA  &   Post-mapping analyses - Samtools
 
 ### The method
 
-BWA is used to map sequences against a reference sequence. In this case, the reference genomes are my bins and the sequences that I map are my trimmed RNA data. This means that code must be written for all 13 bins. The output is a sam-file. 
+BWA is used to map sequences against a reference sequence. In this case, the reference genomes are my bins and the sequences that I map are my trimmed RNA data. This means that code must be written for all 13 bins. The output is a sam-file.
+
+In order to decrease file-size and make analysis easier, the sam-files are converted bam-files and with data sorted.
+
+To extract the relevant information from the bam-files, samtools' flagstat was used with the following command:
+
+$ samtools flagstat bin_X_3X_sorted.bam
 
 ### The results
 
