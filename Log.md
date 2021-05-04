@@ -29,3 +29,7 @@
 # 2021-04-28
 * Completed analysis of the annotation
 * Ran mapping script but didn't look at the output. 
+
+# 2021-05-04
+* Completed mapping
+* Began read counting
