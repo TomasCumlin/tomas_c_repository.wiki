@@ -309,6 +309,8 @@ $ samtools flagstat bin_X_3X_sorted.bam
 
 Due to issues with iterating integers, instead of making a for loop going through single numbers, a list will all the bin names were created, i.e. "bin_x". Since the bins from the binning step using metabat, had the names "binning_x", their names were changed to "bin_x" so the iteration could use the same names for all directories.
 
+The ouput is the out-files which contain a list of gene-IDs (but not the names of them) and their abundance. 
+
 ### The results
 
 ### Short Discussion
