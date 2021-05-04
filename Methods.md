@@ -309,7 +309,12 @@ $ samtools flagstat bin_X_3X_sorted.bam
 
 Due to issues with iterating integers, instead of making a for loop going through single numbers, a list will all the bin names were created, i.e. "bin_x". Since the bins from the binning step using metabat, had the names "binning_x", their names were changed to "bin_x" so the iteration could use the same names for all directories.
 
-The ouput is the out-files which contain a list of gene-IDs (but not the names of them) and their abundance. 
+The ouput is the out-files which contain a list of gene-IDs (but not the names of them) and their abundance. In order to obtain the name of the most expressed genes for each bin, the following procedure was followed.
+
+* The out-files were sorted using: $sort -k 2n <file name>
+* The three most expressed genes were selected. 
+* The IDs of these genes were searched for in the gff-file using: $grep <"gene ID"> <file name of the bin>
+* Then the gene name could be searched for in ncbi to obtain information about its function.
 
 ### The results
 
