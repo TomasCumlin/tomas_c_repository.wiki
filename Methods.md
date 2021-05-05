@@ -318,6 +318,124 @@ The ouput is the out-files which contain a list of gene-IDs (but not the names o
 
 ### The results
 
+### Bin 2
+          
+|                 | **SRR4342137**           |        | **SRR4342139**          |        |
+|-----------------|----------------------|--------|----------------------|--------|
+| Expression rank | Gene name            | Counts | Gene name            | Counts |
+|               1 | hypothetical protein |   1092 | hypothetical protein |    480 |
+|               2 | hypothetical protein |    468 | pheT                 |     81 |
+|               3 | hypothetical protein |    224 | ybeY                 |     36 |
+
+
+### Bin 2
+
+|                 | SRR4342137           |        | SRR4342139           |        |
+|-----------------|----------------------|--------|----------------------|--------|
+| Expression rank | Gene name            | Counts | Gene name            | Counts |
+|               1 | hypothetical protein |    101 | hypothetical protein |    384 |
+|               2 | dnaK                 |     68 | dnaK                 |    105 |
+|               3 | lon2                 |     56 | rpmI                 |     63 |
+
+### Bin 5
+
+|                 | SRR4342137           |        | SRR4342139           |        |
+|-----------------|----------------------|--------|----------------------|--------|
+| Expression rank | Gene name            | Counts | Gene name            | Counts |
+|               1 | radA                 |   3189 | rpsS                 |    105 |
+|               2 | rpsS                 |    141 | hypothetical protein |     96 |
+|               3 | hypothetical protein |     97 | dnaK                 |     46 |
+
+### Bin 8
+
+|                 | SRR4342137 |        | SRR4342139 |        |
+|-----------------|------------|--------|------------|--------|
+| Expression rank | Gene name  | Counts | Gene name  | Counts |
+|               1 | tuf_2      |     25 | tuf_2      |     12 |
+|               2 | groL1      |     14 | atpA       |      6 |
+|               3 | rpoB       |     12 | rlmB       |      6 |
+
+### Bin 11
+
+|                 | SRR4342137           |        | SRR4342139           |        |
+|-----------------|----------------------|--------|----------------------|--------|
+| Expression rank | Gene name            | Counts | Gene name            | Counts |
+|               1 | hypothetical protein |    610 | hypothetical protein |    261 |
+|               2 | tuf                  |     10 | groL1_2              |     15 |
+|               3 | groL1_2              |      9 | hypothetical protein |     11 |
+
+### Bin 12
+
+|                 | SRR4342137           |        | SRR4342139           |        |
+|-----------------|----------------------|--------|----------------------|--------|
+| Expression rank | Gene name            | Counts | Gene name            | Counts |
+|               1 | hypothetical protein |     33 | hypothetical protein |     60 |
+|               2 | hypothetical protein |     27 | hypothetical protein |     43 |
+|               3 | tuf                  |     15 | fusA                 |     31 |
+
+### Bin 15
+
+|                 | SRR4342137           |        | SRR4342139           |        |
+|-----------------|----------------------|--------|----------------------|--------|
+| Expression rank | Gene name            | Counts | Gene name            | Counts |
+|               1 | hypothetical protein |     49 | hypothetical protein |     31 |
+|               2 | hypothetical protein |     25 | hypothetical protein |     19 |
+|               3 | hypothetical protein |     18 | hypothetical protein |     14 |
+
+### Bin 16
+
+|                 | SRR4342137           |        | SRR4342139           |        |
+|-----------------|----------------------|--------|----------------------|--------|
+| Expression rank | Gene name            | Counts | Gene name            | Counts |
+|               1 | hypothetical protein |    418 | pnp_1                |    111 |
+|               2 | pnp_1                |     94 | hypothetical protein |     88 |
+|               3 | rpoC                 |     10 | hypothetical protein |     37 |
+
+### Bin 18
+
+|                 | SRR4342137           |        | SRR4342139           |        |
+|-----------------|----------------------|--------|----------------------|--------|
+| Expression rank | Gene name            | Counts | Gene name            | Counts |
+|               1 | hypothetical protein |    474 | hypothetical protein |    161 |
+|               2 | hypothetical protein |    187 | tuf_2                |     81 |
+|               3 | dnaK                 |     66 | dnaK                 |     66 |
+
+### Bin 20
+
+|                 | SRR4342137           |        | SRR4342139 |        |
+|-----------------|----------------------|--------|------------|--------|
+| Expression rank | Gene name            | Counts | Gene name  | Counts |
+|               1 | tufA                 |     24 | tufA       |     31 |
+|               2 | hypothetical protein |     19 | groL1      |     18 |
+|               3 | fusA                 |     10 | fabG_1     |     16 |
+
+### Bin 23
+
+|                 | SRR4342137           |        | SRR4342139           |        |
+|-----------------|----------------------|--------|----------------------|--------|
+| Expression rank | Gene name            | Counts | Gene name            | Counts |
+|               1 | hypothetical protein |    732 | hypothetical protein |    972 |
+|               2 | tuf                  |     25 | topA                 |     90 |
+|               3 | fusA                 |     14 | hypothetical protein |     35 |
+
+### Bin 25
+
+|                 | SRR4342137           |        | SRR4342139           |        |
+|-----------------|----------------------|--------|----------------------|--------|
+| Expression rank | Gene name            | Counts | Gene name            | Counts |
+|               1 | hypothetical protein |    234 | hypothetical protein |    108 |
+|               2 | hypothetical protein |     64 | hypothetical protein |     98 |
+|               3 | speE_6               |     29 | icd_2                |     96 |
+
+### Bin 26
+
+|                 | SRR4342137 |        | SRR4342139 |        |
+|-----------------|------------|--------|------------|--------|
+| Expression rank | Gene name  | Counts | Gene name  | Counts |
+|               1 | groL       |     43 | fliC       |    109 |
+|               2 | dacC       |     33 | takP       |     63 |
+|               3 | fusA       |      9 | groL       |     50 |
+
 ### Short Discussion
 
 
