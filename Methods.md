@@ -438,4 +438,14 @@ The ouput is the out-files which contain a list of gene-IDs (but not the names o
 
 ### Short Discussion
 
+# Phylogenetic placement - Phylophlan
+
+### The Method
+
+The purpose is to reconstruct a phylogenetic tree using these genomes. The genomes will have a shared core genome, and from there, it can be possible to estimate how closely related the species are and help to classify them. 
+
+Phylophlan reconstructs phylogenetic trees. 
+
+### Results
+### Short Discussion
 
