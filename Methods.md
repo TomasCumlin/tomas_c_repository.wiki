@@ -473,6 +473,7 @@ _Figure x. The obtained tree-file visualised as a circular tree._
 | Bin 23 | inopinata (t647533207)           | inopinata (t647533207)                | Order: Actinomycetales       |
 | Bin 25 |     Nitrospira   (t649633030)    |     Nitrospira   (t649633030)         | Kingdom: Bacteria            |
 | Bin 26 |     vinosum   (t646564502)       |     vinosum   (t646564502)            | Class:   Gammaproteobacteria |
+
 _Table x. The species in which was the most closely related to the bins, and what checkM had classified each bin as._
 
 ### Short Discussion
