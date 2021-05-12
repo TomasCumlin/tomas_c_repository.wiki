@@ -34,7 +34,9 @@
 * Completed mapping
 * Began read counting
 
-# 2021-05-12
+# 2021-05-11
 * Started the phylogenetic placement using phylophlan. After almost 4 h running job, the slurm message said that sbatch failed. There is however a lot of output data will be checked out the next day. 
 
-
+# 2021-05-12
+* Managed to create a phylogenetic tree of the obtained tree file from phylophlan.
+* All basic analysis are completed. The plan is to go through all discussion questions and complete the required wiki content, and if time, attempt extra analysis.
