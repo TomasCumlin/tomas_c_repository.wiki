@@ -442,13 +442,20 @@ The ouput is the out-files which contain a list of gene-IDs (but not the names o
 
 ### The Method
 
-The purpose is to reconstruct a phylogenetic tree using these genomes. The genomes will have a shared core genome, and from there, it can be possible to estimate how closely related the species are and help to classify them. 
+Phylophlan is used to reconstruct a phylogenetic tree out of these genomes. By doing this, it is possible to see how the species relate to each other in an evolutionary context. The genomes will have a shared core genome, and from there, it can be possible to estimate how closely related the species are and help to classify them. 
 
-Phylophlan reconstructs phylogenetic trees.
+In this case, the PhyloPhlAn 3.0 script (phylophlan.py), already available at Uppmax, is used and no installation of the software has to be made. Because of this, some changes from the student manual are made in terms of which modules are loaded. Phylophlan is loaded, and an older version of python (2.7.11). Biopython is not loaded.
 
-The tree file is visualized in itol as circular tree. 
-Then each bin can be searched for and see which id is the closet related to that bin. Then compare that bin to what checkM provided. 
+From the phylophlan software environment in Uppmax, soft links are created in one’s personal folder at Uppmax. In order for the script to work, that folder structure has to be the same as the folder structure in the phylophlan environment on Uppmax.
+
+One folder in the personal workspace is named “metagenome”, which is the title of this project. In that folder, the bins obtained from metabat and further selected through checkM, are placed. These bins are the input in the phylophlan script command.  
+
+The output is a phylogenetic tree which contains several species, and the bins placed among them, pending on which they are the most closely related to. The tree file is visualized in itol as  a circular tree, since there are so many species included. At this webpage, it is possible to search for the bins and where they are located in the tree, and then see the id of the species most closely related to them. Thereafter, this identification can be compared to the one provided by checkM to see if the results from the two softwares comply.
 
 ### Results
-### Short Discussion
 
+Figure x. The obtained tree-file visualised as a circular tree.
+
+Table x. The species in which was the most closely related to the bins, and what checkM had classified each bin as.
+
+### Short Discussion
