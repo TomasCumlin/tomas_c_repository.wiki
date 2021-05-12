@@ -33,3 +33,8 @@
 # 2021-05-04
 * Completed mapping
 * Began read counting
+
+# 2021-05-12
+* Started the phylogenetic placement using phylophlan. After almost 4 h running job, the slurm message said that sbatch failed. There is however a lot of output data will be checked out the next day. 
+
+
