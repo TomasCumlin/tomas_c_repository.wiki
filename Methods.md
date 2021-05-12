@@ -460,19 +460,19 @@ _Figure x. The obtained tree-file visualised as a circular tree._
 
 | Bin    | Closest related species          | Closest related identified species  | checkM's classification      |
 |--------|----------------------------------|---------------------------------------|------------------------------|
-| Bin 2  | Bin 2                            |     ferrooxidans   (t644736322)       | Kingdom: Bacteria            |
-| Bin 3  | Bin 5                            |     thalassium   (t642555123)         | Kingdom: Bacteria            |
-| Bin 5  | Bin 3                            |     thalassium   (t642555123)         | Kingdom: Bacteria            |
-| Bin 8  | Bin 8                            |     ferrooxidans   (t644736322)       | Kingdom: Bacteria            |
-| Bin 11 | Bin 15                           |     marina   (t638341020)             | Kingdom: Bacteria            |
-| Bin 12 | Bin 2, Bin 8                     |     ferrooxidans   (t644736322)       | Kingdom: Bacteria            |
-| Bin 15 | Bin 11                           |     marina   (t638341020)             | Kingdom: Bacteria            |
-| Bin 16 | Bin 3, Bin 5                     |     thalassium   (t642555123)         | Kingdom: Bacteria            |
-| Bin 18 |     placidus   (t646564534)      |     placidus   (t646564534)           | Phylum: Euryarchaeota        |
-| Bin 20 |     woesei   (t646311917)        |     woesei   (t646311917)             | Phylum: Actinobacteria       |
-| Bin 23 | inopinata (t647533207)           | inopinata (t647533207)                | Order: Actinomycetales       |
-| Bin 25 |     Nitrospira   (t649633030)    |     Nitrospira   (t649633030)         | Kingdom: Bacteria            |
-| Bin 26 |     vinosum   (t646564502)       |     vinosum   (t646564502)            | Class:   Gammaproteobacteria |
+| Bin 2  | Bin 2                            |     Acidimicrobium ferrooxidans, strain DSM 10331 (t644736322)       | Kingdom: Bacteria            |
+| Bin 3  | Bin 5                            |     Chloroherpeton thalassium, strain 35110 (t642555123)         | Kingdom: Bacteria            |
+| Bin 5  | Bin 3                            |     Chloroherpeton thalassium, strain 35110 (t642555123)           | Kingdom: Bacteria            |
+| Bin 8  | Bin 8                            |     Acidimicrobium ferrooxidans, strain DSM 10331 (t644736322)       | Kingdom: Bacteria            |
+| Bin 11 | Bin 15                           |     Blastopirellula marina, strain 3645 (t638341020)             | Kingdom: Bacteria            |
+| Bin 12 | Bin 2, Bin 8                     |     Acidimicrobium ferrooxidans, strain DSM 10331 (t644736322)       | Kingdom: Bacteria            |
+| Bin 15 | Bin 11                           |     Blastopirellula marina, strain 3645 (t638341020)              | Kingdom: Bacteria            |
+| Bin 16 | Bin 3, Bin 5                     |     Chloroherpeton thalassium, strain 35110 (t642555123)           | Kingdom: Bacteria            |
+| Bin 18 |     t646564534      |     Ferroglobus placidus, strain 10642 (t646564534)           | Phylum: Euryarchaeota        |
+| Bin 20 |    t646311917        |     Conexibacter woesei, strain 14684 (t646311917)             | Phylum: Actinobacteria       |
+| Bin 23 | t647533207           | Scardovia inopinata, strain F0304 (t647533207)                | Order: Actinomycetales       |
+| Bin 25 |      t649633030    |     Candidatus Nitrospira Nitrospira, strain defluvii (t649633030)         | Kingdom: Bacteria            |
+| Bin 26 |     t646564502       |     Allochromatium vinosum, strain DSM 180 (t646564502)            | Class:   Gammaproteobacteria |
 
 _Table x. The species in which was the most closely related to the bins, and what checkM had classified each bin as._
 
