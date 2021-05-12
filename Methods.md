@@ -444,7 +444,10 @@ The ouput is the out-files which contain a list of gene-IDs (but not the names o
 
 The purpose is to reconstruct a phylogenetic tree using these genomes. The genomes will have a shared core genome, and from there, it can be possible to estimate how closely related the species are and help to classify them. 
 
-Phylophlan reconstructs phylogenetic trees. 
+Phylophlan reconstructs phylogenetic trees.
+
+The tree file is visualized in itol as circular tree. 
+Then each bin can be searched for and see which id is the closet related to that bin. Then compare that bin to what checkM provided. 
 
 ### Results
 ### Short Discussion
