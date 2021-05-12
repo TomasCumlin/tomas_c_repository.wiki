@@ -454,8 +454,25 @@ The output is a phylogenetic tree which contains several species, and the bins p
 
 ### Results
 
-Figure x. The obtained tree-file visualised as a circular tree.
 
-Table x. The species in which was the most closely related to the bins, and what checkM had classified each bin as.
+![](https://github.com/TomasCumlin/tomas_c_repository/blob/main/images/tree_circular.png)
+_Figure x. The obtained tree-file visualised as a circular tree._
+
+| Bin    | Closest related species          | Closest related identified species  | checkM's classification      |
+|--------|----------------------------------|---------------------------------------|------------------------------|
+| Bin 2  | Bin 2                            |     ferrooxidans   (t644736322)       | Kingdom: Bacteria            |
+| Bin 3  | Bin 5                            |     thalassium   (t642555123)         | Kingdom: Bacteria            |
+| Bin 5  | Bin 3                            |     thalassium   (t642555123)         | Kingdom: Bacteria            |
+| Bin 8  | Bin 8                            |     ferrooxidans   (t644736322)       | Kingdom: Bacteria            |
+| Bin 11 | Bin 15                           |     marina   (t638341020)             | Kingdom: Bacteria            |
+| Bin 12 | Bin 2, Bin 8                     |     ferrooxidans   (t644736322)       | Kingdom: Bacteria            |
+| Bin 15 | Bin 11                           |     marina   (t638341020)             | Kingdom: Bacteria            |
+| Bin 16 | Bin 3, Bin 5                     |     thalassium   (t642555123)         | Kingdom: Bacteria            |
+| Bin 18 |     placidus   (t646564534)      |     placidus   (t646564534)           | Phylum: Euryarchaeota        |
+| Bin 20 |     woesei   (t646311917)        |     woesei   (t646311917)             | Phylum: Actinobacteria       |
+| Bin 23 | inopinata (t647533207)           | inopinata (t647533207)                | Order: Actinomycetales       |
+| Bin 25 |     Nitrospira   (t649633030)    |     Nitrospira   (t649633030)         | Kingdom: Bacteria            |
+| Bin 26 |     vinosum   (t646564502)       |     vinosum   (t646564502)            | Class:   Gammaproteobacteria |
+_Table x. The species in which was the most closely related to the bins, and what checkM had classified each bin as._
 
 ### Short Discussion
