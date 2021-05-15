@@ -471,7 +471,7 @@ _Figure x. The obtained tree-file visualised as a circular tree._
 | Bin 18 |     t646564534      |     Ferroglobus placidus, strain 10642 (t646564534)           | Phylum: Euryarchaeota        |
 | Bin 20 |    t646311917        |     Conexibacter woesei, strain 14684 (t646311917)             | Phylum: Actinobacteria       |
 | Bin 23 | t647533207           | Scardovia inopinata, strain F0304 (t647533207)                | Order: Actinomycetales       |
-| Bin 25 |      t649633030    |     Candidatus Nitrospira Nitrospira, strain defluvii (t649633030)         | Kingdom: Bacteria            |
+| Bin 25 |      t649633030    |     Nitrospira defluvii (t649633030)         | Kingdom: Bacteria            |
 | Bin 26 |     t646564502       |     Allochromatium vinosum, strain DSM 180 (t646564502)            | Class:   Gammaproteobacteria |
 
 _Table x. The species in which was the most closely related to the bins, and what checkM had classified each bin as._
@@ -480,5 +480,5 @@ _Table x. The species in which was the most closely related to the bins, and wha
 
 When comparing each bin’s closest related species with its checkM classification, everything complies except for bin 23. Bin 23’s closest related species was Scardovia inopinata, which belongs to the order Bifidobacteriales. CheckM predicted bin 23 to belong to the order Actinomycetales. When observing the phylogenetic tree in iTOL, at rectangular format, it can be seen that bin 23 is not closely related to any species, which could explain why its closest neighbor in the tree is of another order. Considering that all other bins have complying results from phylophlan and checkM, it is likely that the results from checkM are reliable. 
 
-It can be observed that some bins’ closest neighbor are another bin, which is reasonable since they derive from the same environment and similar species with similar properties will reside there.
+It can be observed that some bins’ closest neighbour are another bin, which is reasonable since they derive from the same environment and similar species with similar properties will reside there.
 
