@@ -416,3 +416,19 @@ The problem will differ between alignment of prokaryotic and eukaryotic genomes 
 ### How is the quality of those variants?
 ### What is the difference between the variant quality, the mapping quality and the fastq quality?
 ### How are these variantes distributed along the genome?
+
+***
+
+# Phylogenetic placement 
+
+### How precise are the taxonomic ID’s you got?
+
+I don’t have any taxonomic ID’s for my bins, but the taxonomic ID’s of the other leaves of the phylogenetic tree are at species level. This includes the species that are the closest related to the bins (they are presented under Methods and Results wiki page). 
+
+### How could you improve them?
+
+One way would be to use several databases using my dataset. Then I could get a higher certainty if my taxonomic ID’s are correct. 
+
+### What are the implications of erroneous IDs to the analyses?
+
+If the taxonomic ID’s are incorrect, the conclusion about what species and what metabolic functions the species have, will likely be incorrect. 
