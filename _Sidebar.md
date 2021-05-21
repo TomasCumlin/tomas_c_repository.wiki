@@ -10,7 +10,6 @@
    * Project organization 
 
 * [Methods and Results](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results)
-   * This contains what methods I was using, what results I got and short discussion of the results.
    * [Trimming RNA data - Trimmomatic](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results#trimming-rna-data---trimmomatic)
    * [Metagenomic assembly - Megahit](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results#metagenomic-assembly---megahit)
    * [Assembly evaluation - Metaquast](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results#assembly-evaluation---metaquast)
