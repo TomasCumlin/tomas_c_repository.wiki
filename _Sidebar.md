@@ -1,6 +1,5 @@
 * Introduction
-   * The paper
-   * Goals and hypothesis
+   * [The paper](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#the-paper)
 
 * [Project Plan](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan)
    * [The aim of the project](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#the-aim-of-the-project)
