@@ -1,12 +1,12 @@
 * Introduction
-   * [The paper](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#the-paper)
+   * [The paper](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Introduction-and-Project-Plan#the-paper)
 
-* [Project Plan](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan)
-   * [The aim of the project](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#the-aim-of-the-project)
-   * [Analysis steps](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#analysis-steps)
-   * [Time frame](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#the-time-frame)
-   * [The data](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#the-data)
-   * [Project Organization](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#project-organization)
+* [Project Plan](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Introduction-and-Project-Plan)
+   * [The aim of the project](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Introduction-and-Project-Plan#the-aim-of-the-project)
+   * [Analysis steps](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Introduction-and-Project-Plan#analysis-steps)
+   * [Time frame](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Introduction-and-Project-Plan#the-time-frame)
+   * [The data](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Introduction-and-Project-Plan#the-data)
+   * [Project Organization](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Introduction-and-Project-Plan#project-organization)
 
 * [Methods and Results](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results)
    * [Trimming RNA data - Trimmomatic](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results#trimming-rna-data---trimmomatic)
