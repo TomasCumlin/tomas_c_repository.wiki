@@ -2,12 +2,12 @@
    * The paper
    * Goals and hypothesis
 
-* Project Plan
-   * The aim of the project
-   * Type of analysis
-   * Time frame of the project
-   * Type of data
-   * Project organization 
+* [Project Plan](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan)
+   * [The aim of the project](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#the-aim-of-the-project)
+   * [Analysis steps](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#analysis-steps)
+   * [Time frame](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#the-time-frame)
+   * [The data](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#the-data)
+   * [Project Organization](https://github.com/TomasCumlin/tomas_c_repository/wiki/1.-Project-Plan#project-organization)
 
 * [Methods and Results](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results)
    * [Trimming RNA data - Trimmomatic](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results#trimming-rna-data---trimmomatic)
@@ -33,10 +33,7 @@
    * [Post Mapping Analysis](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#post-mapping-analyses)
    * [Read counting - HTSeq](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results#read-counting---htseq)
    * [Phylogenetic placement - Phylophlan](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#read-counting) 
-
-
- 
   
-* References
+* [References](https://github.com/TomasCumlin/tomas_c_repository/wiki/5.-References)
 
-* Work log
+* [Work Log](https://github.com/TomasCumlin/tomas_c_repository/wiki/4.-Log)
