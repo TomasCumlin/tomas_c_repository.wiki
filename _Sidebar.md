@@ -21,7 +21,21 @@
    * [Phylogenetic placement - Phylophlan](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results#phylogenetic-placement---phylophlan) 
    * [Expression analysis - expression of a gene group](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results#expression-analysis---expression-of-a-gene-group)  
 
-* Discussion of the results  
+* [Discussion of the results](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results) 
+   * [Reads quality control](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#reads-quality-control)
+   * [Trimming RNA data - Trimmomatic](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#reads-preprocessing)
+   * [Metagenomic assembly - Megahit](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#metagenome-assembly)
+   * [Assembly evaluation - Metaquast](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#assembly-evaluation)
+   * [Binning - Metabat](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#binning)
+   * [Binning Evaluation - CheckM](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#binning-evaluation)
+   * [Annotation - Prokka](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#annotation)
+   * [Mapping - BWA & Post-mapping analyses - Samtools](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#mapping)
+   * [Post Mapping Analysis](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#post-mapping-analyses)
+   * [Read counting - HTSeq](https://github.com/TomasCumlin/tomas_c_repository/wiki/2.-Methods-and-Results#read-counting---htseq)
+   * [Phylogenetic placement - Phylophlan](https://github.com/TomasCumlin/tomas_c_repository/wiki/3.-Discussion-of-the-results#read-counting) 
+
+
+ 
   
 * References
 
